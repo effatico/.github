@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Welcome to Effatico
+# Welcome to Effati Consulting Tech Hub
 
 **Innovative AI Solutions & Digital Transformation**
 
