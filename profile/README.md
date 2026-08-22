@@ -1,14 +1,13 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/effatico/.github/main/profile/effati-banner.svg" alt="Effati Consulting" width="100%" onerror="this.style.display='none'">
+  <img src="https://raw.githubusercontent.com/effatico/.github/main/profile/effati-banner.svg" alt="Effati Consulting — AI-Native Software Consultancy, Stockholm" width="100%">
 
-  <h1>Effati Consulting</h1>
   <h3>AI-Native Software Consultancy — Stockholm, Sweden</h3>
 
   <p>
-    <a href="https://effati.se"><img src="https://img.shields.io/badge/effati.se-2563EB?style=for-the-badge&logo=safari&logoColor=white"></a>
-    <a href="mailto:info@effati.se"><img src="https://img.shields.io/badge/info@effati.se-DC2626?style=for-the-badge&logo=gmail&logoColor=white"></a>
-    <a href="https://www.google.com/maps/place/Stockholm"><img src="https://img.shields.io/badge/Stockholm%2C%20SE-059669?style=for-the-badge&logo=google-maps&logoColor=white"></a>
-    <a href="https://github.com/effatico"><img src="https://img.shields.io/badge/GitHub-effatico-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+    <a href="https://effati.se"><img src="https://img.shields.io/badge/effati.se-2563EB?style=for-the-badge&logo=safari&logoColor=white" alt="Website: effati.se"></a>
+    <a href="mailto:info@effati.se"><img src="https://img.shields.io/badge/info@effati.se-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: info@effati.se"></a>
+    <a href="https://www.google.com/maps/place/Stockholm,+Sweden"><img src="https://img.shields.io/badge/Stockholm%2C%20SE-059669?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location: Stockholm, Sweden"></a>
+    <a href="https://github.com/effatico"><img src="https://img.shields.io/badge/GitHub-effatico-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: effatico"></a>
   </p>
 
   <img src="https://komarev.com/ghpvc/?username=effatico&style=flat-square&color=blue" alt="Profile views">
@@ -118,6 +117,19 @@ MCP server that gives AI assistants access to **GPT-5, Perplexity Sonar, and GPT
 
 ---
 
+## 🤝 Contributing
+
+Our open source projects are built in the open and we welcome contributions — bug reports, docs fixes, and pull requests alike.
+
+| Guide | |
+|---|---|
+| 📋 **Contributing** | [How to contribute](https://github.com/effatico/.github/blob/main/CONTRIBUTING.md) |
+| 🤗 **Code of Conduct** | [Contributor Covenant v2.1](https://github.com/effatico/.github/blob/main/CODE_OF_CONDUCT.md) |
+| 🔒 **Security** | [Report a vulnerability](https://github.com/effatico/.github/blob/main/SECURITY.md) |
+| 💬 **Support** | [Getting help](https://github.com/effatico/.github/blob/main/SUPPORT.md) |
+
+---
+
 ## 📬 Let's Talk
 
 Building something ambitious? Exploring AI for your product? Need a sparring partner for architecture or strategy? We're always happy to chat.
@@ -135,6 +147,6 @@ Building something ambitious? Exploring AI for your product? Need a sparring par
 
 ### **Ship smarter. Move faster. Build with AI.**
 
-<sub>© 2024 Effati Consulting AB</sub>
+<sub>© 2026 Effati Consulting AB</sub>
 
 </div>

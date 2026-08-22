@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Documentation
+    url: https://github.com/effatico
+    about: Check the repository README and docs before opening an issue.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/effatico/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, never as a public issue.
+  - name: 💬 Commercial support & consulting
+    url: https://effati.se
+    about: Need guaranteed response times, a custom feature, or an architecture review?

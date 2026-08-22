@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Effati Consulting — AI-Native Software Consultancy, Stockholm">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#grid)" opacity="0.6"/>
+  <rect width="1200" height="280" fill="url(#fade)"/>
+
+  <!-- node graph motif -->
+  <g stroke="#2563EB" stroke-width="1.5" opacity="0.55" fill="none">
+    <path d="M980 70 L1070 120 L1030 205 L930 190 L980 70 Z"/>
+    <path d="M980 70 L1030 205"/>
+    <path d="M1070 120 L930 190"/>
+    <path d="M1070 120 L1150 90"/>
+    <path d="M930 190 L860 230"/>
+  </g>
+  <g fill="#38BDF8">
+    <circle cx="980" cy="70" r="6"/>
+    <circle cx="1070" cy="120" r="6"/>
+    <circle cx="1030" cy="205" r="6"/>
+    <circle cx="930" cy="190" r="6"/>
+    <circle cx="1150" cy="90" r="4" fill="#34D399"/>
+    <circle cx="860" cy="230" r="4" fill="#34D399"/>
+  </g>
+
+  <!-- wordmark -->
+  <g font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="80" y="118" fill="#F8FAFC" font-size="62" font-weight="700" letter-spacing="-1.5">Effati Consulting</text>
+    <text x="82" y="164" fill="#94A3B8" font-size="24" font-weight="500" letter-spacing="0.5">AI-Native Software Consultancy · Stockholm, Sweden</text>
+    <text x="82" y="216" fill="#64748B" font-size="17" font-weight="500" letter-spacing="2.2">TYPESCRIPT · GO · RUST · PYTHON · JAVA · AWS · KUBERNETES</text>
+  </g>
+
+  <rect x="0" y="272" width="1200" height="8" fill="url(#accent)"/>
+</svg>

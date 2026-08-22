@@ -1,0 +1,53 @@
+name: ✨ Feature Request
+description: Suggest a new capability or an improvement
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Great ideas start with a clear problem. Tell us what you are trying to do before
+        proposing a specific solution — that gives us room to find the best fit.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: The user-facing pain point, not the implementation.
+      placeholder: I cannot restrict search to a subdirectory, so results from vendored code drown out my own.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What you would like to see happen. Sketch an API or CLI shape if useful.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches, workarounds you are using today, or how other tools solve this.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is this to you?
+      options:
+        - Nice to have
+        - Would meaningfully improve my workflow
+        - Blocking my adoption of this project
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I am willing to open a pull request for this
+          required: false
