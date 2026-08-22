@@ -1,122 +1,140 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/effatico/.github/main/profile/effati-banner.svg" alt="Effati Consulting" width="100%" onerror="this.style.display='none'">
 
-# Welcome to Effati Consulting Tech Hub
+  <h1>Effati Consulting</h1>
+  <h3>AI-Native Software Consultancy — Stockholm, Sweden</h3>
 
-**Innovative AI Solutions & Digital Transformation**
+  <p>
+    <a href="https://effati.se"><img src="https://img.shields.io/badge/effati.se-2563EB?style=for-the-badge&logo=safari&logoColor=white"></a>
+    <a href="mailto:info@effati.se"><img src="https://img.shields.io/badge/info@effati.se-DC2626?style=for-the-badge&logo=gmail&logoColor=white"></a>
+    <a href="https://www.google.com/maps/place/Stockholm"><img src="https://img.shields.io/badge/Stockholm%2C%20SE-059669?style=for-the-badge&logo=google-maps&logoColor=white"></a>
+    <a href="https://github.com/effatico"><img src="https://img.shields.io/badge/GitHub-effatico-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  </p>
 
-[![Website](https://img.shields.io/badge/Website-effati.se-blue?style=for-the-badge&logo=google-chrome)](https://effati.se)
-[![Email](https://img.shields.io/badge/Email-info@effati.se-red?style=for-the-badge&logo=gmail)](mailto:info@effati.se)
-[![Location](https://img.shields.io/badge/Location-Stockholm%2C%20Sweden-green?style=for-the-badge&logo=google-maps)](https://goo.gl/maps/Stockholm)
-
+  <img src="https://komarev.com/ghpvc/?username=effatico&style=flat-square&color=blue" alt="Profile views">
 </div>
 
 ---
 
-## 🚀 About Effati Consulting
+## 🧠 What We Do
 
-Stockholm-based consultancy specializing in AI integration and sustainable digital solutions. We combine cutting-edge artificial intelligence with practical business applications to drive meaningful transformation for our clients.
+We help companies ship smarter software — from **AI integration strategy** to **production-grade systems**. Based in Stockholm, we work with startups and enterprises across Europe to build, optimize, and scale their technology.
 
-Our approach centers on careful listening, thorough analysis, and providing well-researched options that align with your specific needs and goals. We believe in building long-term partnerships through professional excellence and genuine understanding of your challenges.
+| AI & LLMs | Cloud & Infra | Full-Stack | Open Source |
+|---|---|---|---|
+| LLM integration & strategy | AWS architecture | TypeScript / Go / Rust | MCP servers & tooling |
+| Custom AI agents & tools | Kubernetes & Docker | React / Next.js / Angular | Code intelligence & search |
+| Prompt engineering & MLOps | CI/CD pipelines | API design & microservices | Developer productivity |
 
-## 💡 Core Expertise
+---
 
-**Artificial Intelligence & Machine Learning**
-- LLM integration and AI strategy consulting
-- Custom AI tool development
-- Intelligent automation and workflow optimization
-- Model Context Protocol (MCP) server development
+## 🔥 Featured Open Source
 
-**Cloud & Infrastructure**
-- AWS deployment and architecture
-- Cloud-native application development
-- Scalable infrastructure design
-- Database management (MongoDB, MySQL)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Full-Stack Development**
-- Modern web applications (React, Angular, TypeScript)
-- API design and microservices
-- Real-time systems and event-driven architectures
-- DevOps and CI/CD pipeline implementation
+### ⚡ [endex](https://github.com/effatico/endex)
 
-**Digital Strategy & Analytics**
-- Business process automation
-- Data science and analytics
-- UX/UI design and optimization
-- SEO and digital marketing
-- Leadership development
+Extremely fast code indexer with millisecond substring search, knowledge graph, and hybrid semantic search — all in **Rust**.
 
-## 🎯 Featured Projects
+- 🔍 **Substring search** — microseconds, not seconds
+- 🕸️ **Knowledge graph** — callers, callees, imports for any symbol
+- 🧬 **Call flow tracing** — shortest paths between any two symbols
+- 🧠 **Semantic search** — natural language over your codebase
+- 📦 Zero-config install: `brew install effatico/endex/endex`
 
-### ⭐ Kortx MCP - AI Consultation Tools
+[![GitHub stars](https://img.shields.io/github/stars/effatico/endex?style=social)](https://github.com/effatico/endex)
+[![License](https://img.shields.io/github/license/effatico/endex?color=blue)](https://github.com/effatico/endex/blob/main/LICENSE)
 
-An innovative Model Context Protocol (MCP) server that enables AI assistants to leverage GPT-5 and Perplexity models for strategic planning, problem-solving, and real-time web search capabilities.
+</td>
+<td width="50%" valign="top">
 
-[![npm](https://img.shields.io/npm/v/@effatico/kortx-mcp?logo=npm)](https://www.npmjs.com/package/@effatico/kortx-mcp)
-[![GitHub](https://img.shields.io/github/stars/effatico/kortx-mcp?style=social)](https://github.com/effatico/kortx-mcp)
-[![License](https://img.shields.io/github/license/effatico/kortx-mcp)](https://github.com/effatico/kortx-mcp/blob/main/LICENSE)
+### 🎯 [Kortx MCP](https://github.com/effatico/kortx-mcp)
 
-**Key Features:**
-- Strategic planning and alternative approach suggestions
-- Technical documentation improvement
-- Advanced problem-solving and debugging assistance
-- Real-time web search with citations using Perplexity Sonar
-- Dynamic model selection for optimal performance
-- Production-ready with comprehensive security features
+MCP server that gives AI assistants access to **GPT-5, Perplexity Sonar, and GPT Image** — strategic planning, real-time web search with citations, and visual creation.
 
-**Technologies:** TypeScript, Node.js 22+, OpenAI GPT-5, Perplexity API, MCP SDK, Docker
+- 🧠 Multi-model intelligence (GPT-5, Perplexity, GPT Image)
+- 🌐 Real-time web search with source citations
+- 🎨 AI image generation
+- 🔌 Drop-in MCP server for Claude, Cursor, and more
 
-[📦 View on npm](https://www.npmjs.com/package/@effatico/kortx-mcp) | [📖 Documentation](https://github.com/effatico/kortx-mcp#readme) | [🐛 Issues](https://github.com/effatico/kortx-mcp/issues)
+[![npm](https://img.shields.io/npm/v/@effatico/kortx-mcp?color=CB3837&logo=npm)](https://www.npmjs.com/package/@effatico/kortx-mcp)
+[![GitHub stars](https://img.shields.io/github/stars/effatico/kortx-mcp?style=social)](https://github.com/effatico/kortx-mcp)
+[![License](https://img.shields.io/github/license/effatico/kortx-mcp?color=blue)](https://github.com/effatico/kortx-mcp/blob/main/LICENSE)
 
-## 🛠️ Technology Stack
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technology Radar
 
 <div align="center">
 
+**Languages**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**Frameworks & Runtime**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+
+**Cloud & Infra**
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+
+**Data & AI**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
 
-## 📊 Focus Areas
+---
 
-🤖 **AI Integration** - Practical implementation of LLMs and AI tools in business workflows
+## 📊 How We Work
 
-☁️ **Cloud Solutions** - Scalable, secure, and cost-effective cloud architectures
+<div align="center">
 
-🌱 **Sustainable Tech** - Digital solutions that minimize environmental impact
+| 🤖 **AI-First** | ☁️ **Cloud-Native** | 🧪 **Iterative** | 🎯 **Pragmatic** |
+|---|---|---|---|
+| LLMs and agents are first-class tools in our stack — we automate the boring, amplify the creative | Everything we build runs in the cloud with infra-as-code, auto-scaling, and zero-downtime deploys | Ship early, measure, learn, repeat. We believe working software beats perfect slides | We pick the right tool for the job — no hype-driven development. If it ships faster in Go, we use Go |
 
-📈 **Data-Driven Insights** - Analytics and business intelligence for informed decision-making
+</div>
 
-🎨 **User Experience** - Human-centered design that prioritizes accessibility and usability
+---
 
-## 📫 Get in Touch
+## 📬 Let's Talk
 
-Whether you're looking to integrate AI into your workflows, modernize your infrastructure, or build innovative digital products, we're here to help.
+Building something ambitious? Exploring AI for your product? Need a sparring partner for architecture or strategy? We're always happy to chat.
 
-- 🌐 **Website:** [effati.se](https://effati.se)
-- 📧 **Email:** [info@effati.se](mailto:info@effati.se)
-- 📱 **Phone:** [+46 73 222 66 27](tel:+46732226627)
-- 📍 **Location:** Stockholm, Sweden
+| Channel | |
+|---|---|
+| 🌐 **Website** | [effati.se](https://effati.se) |
+| 📧 **Email** | [info@effati.se](mailto:info@effati.se) |
+| 📱 **Phone** | [+46 73 222 66 27](tel:+46732226627) |
+| 📍 **Location** | Stockholm, Sweden |
 
 ---
 
 <div align="center">
 
-**Professional • Innovative • Sustainable**
+### **Ship smarter. Move faster. Build with AI.**
 
-*Building the future of digital solutions, one project at a time.*
+<sub>© 2024 Effati Consulting AB</sub>
 
 </div>
